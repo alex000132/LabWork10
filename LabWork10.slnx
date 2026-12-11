@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LabWork10Tests/LabWork10Tests.csproj" Id="07e08978-d894-4d3b-ae41-1aacc60090d7">
+    <BuildDependency Project="LabWork10.csproj" />
+  </Project>
+  <Project Path="LabWork10.csproj" />
+</Solution>
